@@ -32,3 +32,24 @@ The list is maintained by Second Desk. It favors projects that are open source, 
 - [MinerU](https://github.com/opendatalab/MinerU): Turns PDFs and office documents into Markdown and JSON for use with language models.
 - [Unstructured](https://github.com/Unstructured-IO/unstructured): Tools for extracting clean text and elements from messy documents before they reach a model.
 - [Whisper](https://github.com/openai/whisper): OpenAI speech recognition model that transcribes audio in many languages.
+
+## Web and browser
+
+- [Browser Use](https://github.com/browser-use/browser-use): Library that lets AI agents control a real web browser to complete tasks on websites.
+- [Crawl4AI](https://github.com/unclecode/crawl4ai): Open source web crawler built to turn web pages into content that language models can use.
+- [Exa MCP Server](https://github.com/exa-labs/exa-mcp-server): MCP server that gives agents web search and page fetching through the Exa search API.
+- [Firecrawl](https://github.com/firecrawl/firecrawl): Service and library that turn websites into clean Markdown and structured data for language models.
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp): Microsoft MCP server that gives agents control of a real browser through Playwright.
+- [Skyvern](https://github.com/Skyvern-AI/skyvern): Automates browser workflows using language models and computer vision.
+- [Stagehand](https://github.com/browserbase/stagehand): Browser automation framework that mixes plain code with natural language actions.
+
+## Business and productivity
+
+- [Activepieces](https://github.com/activepieces/activepieces): Open source automation platform whose integrations can also run as MCP servers for agents.
+- [Anthropic Agent Skills](https://github.com/anthropics/skills): Anthropic public collection of Agent Skills covering documents, design, and everyday workflows.
+- [Chatwoot](https://github.com/chatwoot/chatwoot): Open source customer support platform with an omnichannel inbox and a built in AI support agent.
+- [Documenso](https://github.com/documenso/documenso): Open source document signing platform you can host yourself as an alternative to DocuSign.
+- [LibreChat](https://github.com/danny-avila/LibreChat): Self hosted chat client with agents and MCP support across many model providers.
+- [n8n](https://github.com/n8n-io/n8n): Workflow automation platform with native AI steps and hundreds of integrations.
+- [Open WebUI](https://github.com/open-webui/open-webui): Self hosted chat interface for Ollama and OpenAI compatible APIs, with tools and retrieval built in.
+- [Twenty](https://github.com/twentyhq/twenty): Open source CRM with custom objects, workflows, and a built in MCP server.
