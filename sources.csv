@@ -1,0 +1,45 @@
+name,category,url,notes
+Aider,Coding assistants,https://github.com/Aider-AI/aider,Terminal pair programmer that commits edits to your git repo
+Cline,Coding assistants,https://github.com/cline/cline,Autonomous coding agent inside the IDE
+Codex CLI,Coding assistants,https://github.com/openai/codex,OpenAI terminal coding agent
+Gemini CLI,Coding assistants,https://github.com/google-gemini/gemini-cli,Google terminal agent for Gemini
+Goose,Coding assistants,https://github.com/aaif-goose/goose,Local agent for engineering tasks from Block lineage
+OpenHands,Coding assistants,https://github.com/OpenHands/OpenHands,Platform for AI software developer agents
+SWE-agent,Coding assistants,https://github.com/SWE-agent/SWE-agent,Research agent that fixes GitHub issues
+Docling,Data and files,https://github.com/docling-project/docling,Document parsing for AI pipelines
+MarkItDown,Data and files,https://github.com/microsoft/markitdown,Converts office files and PDFs to Markdown
+MinerU,Data and files,https://github.com/opendatalab/MinerU,PDF and document conversion to Markdown and JSON
+Unstructured,Data and files,https://github.com/Unstructured-IO/unstructured,Extraction tools for messy documents
+Whisper,Data and files,https://github.com/openai/whisper,Speech recognition and transcription model
+Browser Use,Web and browser,https://github.com/browser-use/browser-use,Agent control of a real browser
+Crawl4AI,Web and browser,https://github.com/unclecode/crawl4ai,Web crawler built for LLM content
+Exa MCP Server,Web and browser,https://github.com/exa-labs/exa-mcp-server,Web search and fetching for agents via Exa
+Firecrawl,Web and browser,https://github.com/firecrawl/firecrawl,Websites to Markdown and structured data
+Playwright MCP,Web and browser,https://github.com/microsoft/playwright-mcp,Browser control for agents through Playwright
+Skyvern,Web and browser,https://github.com/Skyvern-AI/skyvern,Browser workflow automation with vision
+Stagehand,Web and browser,https://github.com/browserbase/stagehand,Browser automation with natural language actions
+Activepieces,Business and productivity,https://github.com/activepieces/activepieces,Automation platform whose pieces run as MCP servers
+Anthropic Agent Skills,Business and productivity,https://github.com/anthropics/skills,Official Agent Skills collection from Anthropic
+Chatwoot,Business and productivity,https://github.com/chatwoot/chatwoot,Customer support platform with an AI agent
+Documenso,Business and productivity,https://github.com/documenso/documenso,Self hosted document signing
+LibreChat,Business and productivity,https://github.com/danny-avila/LibreChat,Chat client with agents and MCP support
+n8n,Business and productivity,https://github.com/n8n-io/n8n,Workflow automation with native AI steps
+Open WebUI,Business and productivity,https://github.com/open-webui/open-webui,Self hosted chat interface for local and API models
+Twenty,Business and productivity,https://github.com/twentyhq/twenty,Open source CRM with a built in MCP server
+garak,Security and guardrails,https://github.com/NVIDIA/garak,LLM vulnerability scanner from NVIDIA
+Guardrails AI,Security and guardrails,https://github.com/guardrails-ai/guardrails,Input and output validation for LLM apps
+NeMo Guardrails,Security and guardrails,https://github.com/NVIDIA-NeMo/Guardrails,Programmable guardrails from NVIDIA
+Promptfoo,Security and guardrails,https://github.com/promptfoo/promptfoo,Evaluation and red teaming for LLM apps
+Snyk Agent Scan,Security and guardrails,https://github.com/snyk/agent-scan,Scans MCP servers and skills. Began as Invariant Labs mcp-scan
+Awesome MCP Servers,Frameworks and runtimes,https://github.com/punkpeye/awesome-mcp-servers,Community directory of MCP servers
+CrewAI,Frameworks and runtimes,https://github.com/crewAIInc/crewAI,Role based multi agent crews and flows
+Dify,Frameworks and runtimes,https://github.com/langgenius/dify,Visual platform for agentic workflows and RAG
+FastMCP,Frameworks and runtimes,https://github.com/jlowin/fastmcp,Python framework for MCP servers and clients
+GitHub MCP Server,Frameworks and runtimes,https://github.com/github/github-mcp-server,Official GitHub MCP server
+LangChain,Frameworks and runtimes,https://github.com/langchain-ai/langchain,Framework for LLM applications and agents
+Langflow,Frameworks and runtimes,https://github.com/langflow-ai/langflow,Visual builder that deploys flows as APIs or MCP servers
+LlamaIndex,Frameworks and runtimes,https://github.com/run-llama/llama_index,Data framework for LLM applications
+MCP Reference Servers,Frameworks and runtimes,https://github.com/modelcontextprotocol/servers,Official reference MCP server implementations
+Ollama,Frameworks and runtimes,https://ollama.com,Official site for downloads and the model library
+smolagents,Frameworks and runtimes,https://github.com/huggingface/smolagents,Small agents that act by writing Python code
+Windmill,Frameworks and runtimes,https://github.com/windmill-labs/windmill,Scripts turned into workflows and internal apps
