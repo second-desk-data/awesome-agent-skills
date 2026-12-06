@@ -52,6 +52,7 @@ The list is maintained by Second Desk. It favors projects that are open source, 
 - [LibreChat](https://github.com/danny-avila/LibreChat): Self hosted chat client with agents and MCP support across many model providers.
 - [n8n](https://github.com/n8n-io/n8n): Workflow automation platform with native AI steps and hundreds of integrations.
 - [Open WebUI](https://github.com/open-webui/open-webui): Self hosted chat interface for Ollama and OpenAI compatible APIs, with tools and retrieval built in.
+- [SocialMediaScraper Research Skills](https://github.com/aistudio12/socialmediascraper-skills): 20 MIT instruction workflows for source-linked comment, creator, competitor and campaign research; live data needs customer authorization and prepaid balance. [Setup/docs](https://socialmediascraper.org/docs/) · [Website](https://socialmediascraper.org/).
 - [Twenty](https://github.com/twentyhq/twenty): Open source CRM with custom objects, workflows, and a built in MCP server.
 
 ## Security and guardrails
