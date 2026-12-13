@@ -49,6 +49,7 @@ The list is maintained by Second Desk. It favors projects that are open source, 
 - [Anthropic Agent Skills](https://github.com/anthropics/skills): Anthropic public collection of Agent Skills covering documents, design, and everyday workflows.
 - [Chatwoot](https://github.com/chatwoot/chatwoot): Open source customer support platform with an omnichannel inbox and a built in AI support agent.
 - [Documenso](https://github.com/documenso/documenso): Open source document signing platform you can host yourself as an alternative to DocuSign.
+- [Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin): 32 skills and a hosted MCP connection for monitoring posts and comments, scheduling approved LinkedIn content, qualifying leads, and tracking sales opportunities.
 - [LibreChat](https://github.com/danny-avila/LibreChat): Self hosted chat client with agents and MCP support across many model providers.
 - [n8n](https://github.com/n8n-io/n8n): Workflow automation platform with native AI steps and hundreds of integrations.
 - [Open WebUI](https://github.com/open-webui/open-webui): Self hosted chat interface for Ollama and OpenAI compatible APIs, with tools and retrieval built in.
